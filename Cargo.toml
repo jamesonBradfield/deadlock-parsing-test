@@ -1,0 +1,7 @@
+[package]
+name = "deadlock_parser"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+source2-demo = { git = "https://github.com/Rupas1k/source2-demo", features = ["deadlock"] }
